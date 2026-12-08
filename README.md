@@ -1,8 +1,28 @@
+<div align="center">
+
 # ClipForge AI
 
-**Turn hours of gaming streams into highlight clips, beat-synced montages and ready-to-upload YouTube packages, on your own Windows PC.** Free, local and private: your videos never leave your computer.
+**Turn hours of gaming streams into highlight clips, beat-synced montages and ready-to-upload YouTube packages, on your own Windows PC.**<br>
+Free, local and private: your videos never leave your computer.
 
-### [⬇ Download ClipForge AI for Windows (319 MB)](https://github.com/infernoxc/ClipForge-App/releases/latest/download/ClipForge-Setup-0.4.1.exe)
+<a href="https://github.com/infernoxc/ClipForge-App/releases/download/v0.5.0/ClipForge-Setup-0.5.0.exe"><img src="docs/download.svg" width="440" alt="Download ClipForge AI for Windows"></a>
+
+Version 0.5.0, 326 MB, Windows 10 and 11 (64-bit). [All versions](https://github.com/infernoxc/ClipForge-App/releases)
+
+</div>
+
+## How to install
+
+1. Press **Download ClipForge AI** above, then double-click the file you downloaded.
+2. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**. The installer has no paid signing certificate.
+3. Click through the installer. ClipForge opens by itself and adds a desktop shortcut.
+4. Import a video and press **Find highlights**.
+
+Nothing else needs installing: ClipForge brings its own copies of Python and FFmpeg. To close it fully, open **Stop ClipForge** from the Start menu.
+
+**Already installed?** Open **Updates** in the left menu and press **Update now**. Your videos, clips and settings are kept.
+
+## What it looks like
 
 ![Highlights: your own kills found in a 3-hour stream, ready to edit or export](docs/highlights.png)
 
@@ -22,6 +42,8 @@
 
 **And more**
 
+* **Auto-pilot:** tick it on the Import screen, add a video or paste a link, and ClipForge renders its best moments as vertical clips (1 to 10).
+* **Send to Postiz:** save a finished video as a draft, schedule it or post it through your own Postiz.
 * 42 editable styles, 30 caption designs and 21 fonts, with your own saved styles.
 * A facecam box found automatically, with natural skin colour (colour grading touches the game picture only).
 * Vertical, horizontal and square exports, 1080p to 4K, in 20 file types, including MP4, MOV, MKV, WebM, GIF, MP3 and WAV.
@@ -31,17 +53,6 @@
 * Updates from inside the app: open **Updates** in the left menu and press **Update now**.
 
 ![Light mode](docs/light.png)
-
-## Install
-
-1. [Download the installer](https://github.com/infernoxc/ClipForge-App/releases/latest/download/ClipForge-Setup-0.4.1.exe) and double-click it.
-2. Windows may say "Windows protected your PC", because the installer has no paid signing certificate. Click **More info**, then **Run anyway**.
-3. Click through the installer. ClipForge opens by itself and adds a desktop shortcut.
-4. Import a video and press **Find highlights**.
-
-Nothing else needs installing. ClipForge brings its own copies of Python and FFmpeg. To close it fully, open **Stop ClipForge** from the Start menu.
-
-**Already installed?** Open **Updates** in the left menu and press **Update now**. Your videos, clips and settings are kept.
 
 ## What you need
 
