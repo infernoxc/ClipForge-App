@@ -5,9 +5,9 @@
 **Turn hours of gaming streams into highlight clips, beat-synced montages and ready-to-upload YouTube packages, on your own Windows PC.**<br>
 Free, local and private: your videos never leave your computer.
 
-<a href="https://github.com/infernoxc/ClipForge-App/releases/download/v0.5.0/ClipForge-Setup-0.5.0.exe"><img src="docs/download.svg" width="440" alt="Download ClipForge AI for Windows"></a>
+<a href="https://github.com/infernoxc/ClipForge-App/releases/download/v0.6.0-preview.1/ClipForge-RS-Setup-0.6.0-preview.1.exe"><img src="docs/download.svg" width="440" alt="Download ClipForge AI for Windows"></a>
 
-Version 0.5.0, 326 MB, Windows 10 and 11 (64-bit). [All versions](https://github.com/infernoxc/ClipForge-App/releases)
+Version 0.6.0 (rebuilt in Rust), 161 MB, Windows 10 and 11 (64-bit). [All versions](https://github.com/infernoxc/ClipForge-App/releases)
 
 </div>
 
@@ -18,9 +18,9 @@ Version 0.5.0, 326 MB, Windows 10 and 11 (64-bit). [All versions](https://github
 3. Click through the installer. ClipForge opens by itself and adds a desktop shortcut.
 4. Import a video and press **Find highlights**.
 
-Nothing else needs installing: ClipForge brings its own copies of Python and FFmpeg. To close it fully, open **Stop ClipForge** from the Start menu.
+Nothing else needs installing: ClipForge is one program and brings its own copy of FFmpeg. To close it fully, open **Stop ClipForge (Rust)** from the Start menu.
 
-**Already installed?** Open **Updates** in the left menu and press **Update now**. Your videos, clips and settings are kept.
+**Already have 0.5.0?** Open **Updates** in the left menu and press **Update now**. Version 0.6.0 installs next to 0.5.0 as "ClipForge AI (Rust)" and keeps its own library, so 0.5.0 and its videos stay as they are. Import your videos again in 0.6.0.
 
 ## What it looks like
 
@@ -57,7 +57,7 @@ Nothing else needs installing: ClipForge brings its own copies of Python and FFm
 ## What you need
 
 * Windows 10 (version 1903 or newer) or Windows 11, 64-bit.
-* About 1.3 GB for the app, plus room for your videos.
+* About 600 MB for the app, plus room for your videos.
 * Internet the first time you use speech features and captions, because the speech models download then (up to 2 GB). The speech model is chosen to fit your PC's memory. Analysis, editing and exporting then work offline.
 * A graphics card is optional.
 
@@ -68,6 +68,7 @@ Nothing else needs installing: ClipForge brings its own copies of Python and FFm
 * **Games:** PUBG is fully supported. Valorant, Counter-Strike 2, Apex Legends, Fortnite and Call of Duty are experimental: highlights are found from sound and picture only, without kill-feed reading.
 * **Music:** free songs are Creative Commons (CC BY, BY-SA or CC0) from Openverse, ccMixter and the Internet Archive, and ClipForge credits them for you. ClipForge never downloads chart hits. They play in YouTube's own player so you can preview your edit, and you add the song when you post.
 * **Testing:** ClipForge has been tested on Windows 11 with an AMD graphics card, and with graphics-card encoding turned off. Other PCs are untested, so please [report any problem](https://github.com/infernoxc/ClipForge-App/issues).
-* **Your files:** videos and clips are stored in `%LOCALAPPDATA%\ClipForge`. Uninstalling removes the app and keeps them.
+* **YouTube, Twitch and Kick links** need the free yt-dlp program. The first time, open **Troubleshooting** and press **Repair** next to "YouTube and Kick downloads" to fetch it once.
+* **Your files:** videos and clips are stored in `%LOCALAPPDATA%\ClipForge-RS` (0.5.0 used `%LOCALAPPDATA%\ClipForge`). Uninstalling removes the app and keeps them.
 * **Rights:** only use videos and music you have the right to use.
 * **Licences:** ClipForge includes FFmpeg and other open-source software under their own licences. The list and links are in `THIRD-PARTY-NOTICES.txt` in the install folder, and FFmpeg's source code is at [ffmpeg.org](https://ffmpeg.org/download.html).
