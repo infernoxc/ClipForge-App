@@ -5,9 +5,9 @@
 **Turn hours of gaming streams into highlight clips, beat-synced montages and ready-to-upload YouTube packages, on your own Windows PC.**<br>
 Free, local and private: your videos never leave your computer.
 
-<a href="https://github.com/infernoxc/ClipForge-App/releases/download/v0.6.0-preview.1/ClipForge-RS-Setup-0.6.0-preview.1.exe"><img src="docs/download.svg" width="440" alt="Download ClipForge AI for Windows"></a>
+<a href="https://github.com/infernoxc/ClipForge-App/releases/latest/download/ClipForge-Setup.exe"><img src="docs/download.svg" width="440" alt="Download ClipForge AI for Windows"></a>
 
-Version 0.6.0 (rebuilt in Rust), 161 MB, Windows 10 and 11 (64-bit). [All versions](https://github.com/infernoxc/ClipForge-App/releases)
+Version 0.7.0 (rebuilt in Rust), 161 MB, Windows 10 and 11 (64-bit). The button always downloads the newest version. [All versions](https://github.com/infernoxc/ClipForge-App/releases)
 
 </div>
 
@@ -15,12 +15,12 @@ Version 0.6.0 (rebuilt in Rust), 161 MB, Windows 10 and 11 (64-bit). [All versio
 
 1. Press **Download ClipForge AI** above, then double-click the file you downloaded.
 2. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**. The installer has no paid signing certificate.
-3. Click through the installer. ClipForge opens by itself and adds a desktop shortcut.
+3. Click through the installer. ClipForge opens by itself in its own window and adds a desktop shortcut.
 4. Import a video and press **Find highlights**.
 
 Nothing else needs installing: ClipForge is one program and brings its own copy of FFmpeg. To close it fully, open **Stop ClipForge (Rust)** from the Start menu.
 
-**Already have 0.5.0?** Open **Updates** in the left menu and press **Update now**. Version 0.6.0 installs next to 0.5.0 as "ClipForge AI (Rust)" and keeps its own library, so 0.5.0 and its videos stay as they are. Import your videos again in 0.6.0.
+**Already installed?** Open **Updates** in the left menu and press **Update now**. Coming from 0.5.0, your "ClipForge AI" shortcuts then open the new version; 0.5.0's videos stay on your PC but are not brought over, so import them again.
 
 ## What it looks like
 
@@ -29,6 +29,8 @@ Nothing else needs installing: ClipForge is one program and brings its own copy 
 ## What it does
 
 **Finds the moments worth posting.** Point ClipForge at a long stream: a file on your PC, or a YouTube, Twitch or Kick video you have rights to. It reads the PUBG kill feed and the game's own "YOU KILLED" messages, listens for gunfire and your reactions, and works out your in-game name by itself. Each highlight covers the whole fight, from the first shots to the last, and it tells your kills from your teammates' and other players'.
+
+**Keeps every gunshot on its picture.** Sound and picture share one frame-exact timeline in normal speed, slow motion and speed-ups. Slow motion sounds slowed down (or keeps its real pitch, your choice), the kill's effects land on the real gunshot, and you can move the sound earlier or later, change its pitch or fix a recording that drifts.
 
 **Lets you fix anything the AI got wrong.** Every highlight has an Edit window: drag the start and end, play the selection, save, or go back to the AI's choice.
 
