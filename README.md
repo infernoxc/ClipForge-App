@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/icon.png" width="112" alt="ClipForge AI icon">
+
 # ClipForge AI
 
 **Turn hours of gaming streams into highlight clips, beat-synced montages and ready-to-upload YouTube packages, on your own Windows PC.**<br>
@@ -7,7 +9,9 @@ Free, local and private: your videos never leave your computer.
 
 <a href="https://github.com/infernoxc/ClipForge-App/releases/latest/download/ClipForge-Setup.exe"><img src="docs/download.svg" width="440" alt="Download ClipForge AI for Windows"></a>
 
-Version 0.7.0 (rebuilt in Rust), 161 MB, Windows 10 and 11 (64-bit). The button always downloads the newest version. [All versions](https://github.com/infernoxc/ClipForge-App/releases)
+<a href="https://github.com/infernoxc/ClipForge-App/releases/latest"><img src="https://img.shields.io/github/v/release/infernoxc/ClipForge-App?label=newest%20version&color=c20f18" alt="Newest version"></a>
+
+Windows 10 and 11 (64-bit), about 160 MB. The button always downloads the newest version. [All versions](https://github.com/infernoxc/ClipForge-App/releases)
 
 </div>
 
@@ -18,7 +22,7 @@ Version 0.7.0 (rebuilt in Rust), 161 MB, Windows 10 and 11 (64-bit). The button 
 3. Click through the installer. ClipForge opens by itself in its own window and adds a desktop shortcut.
 4. Import a video and press **Find highlights**.
 
-Nothing else needs installing: ClipForge is one program and brings its own copy of FFmpeg. To close it fully, open **Stop ClipForge (Rust)** from the Start menu.
+Nothing else needs installing: ClipForge is one program and brings its own copy of FFmpeg. To close it fully, open **Stop ClipForge** from the Start menu.
 
 **Already installed?** Open **Updates** in the left menu and press **Update now**. Coming from 0.5.0, your "ClipForge AI" shortcuts then open the new version; 0.5.0's videos stay on your PC but are not brought over, so import them again.
 
