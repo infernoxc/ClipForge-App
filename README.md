@@ -5,11 +5,13 @@
 # ClipForge AI
 
 **Turn hours of gaming streams into highlight clips, beat-synced montages and ready-to-upload YouTube packages, on your own Windows PC.**<br>
-Free, local and private: your videos never leave your computer.
+Free, local and private: your videos never leave your computer. A native **Rust** application.
 
 <a href="https://github.com/infernoxc/ClipForge-App/releases/latest/download/ClipForge-Setup.exe"><img src="docs/download.svg" width="440" alt="Download ClipForge AI for Windows"></a>
 
 <a href="https://github.com/infernoxc/ClipForge-App/releases/latest"><img src="https://img.shields.io/github/v/release/infernoxc/ClipForge-App?label=newest%20version&color=c20f18" alt="Newest version"></a>
+<img src="https://img.shields.io/badge/built%20with-Rust-dea584?logo=rust&logoColor=white" alt="Built with Rust">
+<img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?logo=windows&logoColor=white" alt="Windows 10 and 11">
 
 Windows 10 and 11 (64-bit), about 160 MB. The button always downloads the newest version. [All versions](https://github.com/infernoxc/ClipForge-App/releases)
 
@@ -68,6 +70,15 @@ Nothing else needs installing: ClipForge is one program and brings its own copy 
 * A graphics card is optional.
 
 ![Troubleshooting](docs/troubleshooting.png)
+
+## Built in Rust
+
+Since 0.6.0 ClipForge AI is a native Rust program. The old version shipped a full Python runtime and a web-based interface; now it is one program plus its own copy of FFmpeg:
+
+| | 0.5.0 (Python) | 0.7.0 (Rust) |
+|---|---|---|
+| Installer | 326 MB | 161 MB |
+| Space used on the PC | about 1.2 GB | about 520 MB |
 
 ## Good to know
 
